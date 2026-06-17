@@ -1,0 +1,6 @@
+{
+  "name": "Face Swap Video Application",
+  "description": "Une interface pour téléverser une photo et une vidéo afin de générer un échange de visage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
